@@ -1,50 +1,85 @@
-# C Programming Projects 💻
+# C Programming Projects
 
-A collection of mini projects and practice programs I'm building while learning C from scratch. Every project here is small, focused, and meant to lock in one concept at a time.
+A collection of C programs and mini-projects developed while learning the fundamentals of C programming. This repository documents my progress through practical implementation of programming concepts, problem-solving, and logical thinking.
+
+## Overview
+
+The repository contains beginner-level programs covering fundamental C programming concepts, including conditional statements, loops, operators, and number manipulation.
 
 ## Projects
 
-| **#** | **Project** | **Concepts Used** |
-| ----- | ---------- | ---------------- |
-| 1 | [Even Odd Checker](https://github.com/mayursec/C-programming-projects/blob/main/even_odd_checker.c) | `scanf`, `printf`, `if-else`, `%` operator |
-| 2 | [Voting Age Verifier](https://github.com/mayursec/C-programming-projects/blob/main/voting_age_verifier.c) | `scanf`, `printf`, `if-else`, relational operators |
-| 3 | [Calculator (if-else)](https://github.com/mayursec/C-programming-projects/blob/main/calculator_ifelse.c) | `do-while`, `if-else`, arithmetic operators, menu-driven input, division-by-zero check |
-| 4 | [Calculator (switch)](https://github.com/mayursec/C-programming-projects/blob/main/calculator_switch.c) | `do-while`, `switch-case`, arithmetic operators, menu-driven input |
-| 5 | [Marks Grade Calculator](https://github.com/mayursec/C-programming-projects/blob/main/grade_calculator.c) | `scanf`, `printf`, `if-else` ladder, `&&` / `||` |
-| 6 | [Star Patterns](https://github.com/mayursec/C-programming-projects/blob/main/star_patterns.c) | nested loops, `for` loop, pattern printing (right triangle, inverted triangle, pyramid) |
-| 7 | Armstrong Number Checker | `while` loop, `%` operator, integer division, digit extraction, arithmetic operators |
+| No. | Program | Concepts Covered |
+|:---:|---|---|
+| 01 | Even/Odd Checker | Conditional Statements, Modulo Operator |
+| 02 | Voting Age Verifier | Conditional Statements, Relational Operators |
+| 03 | Calculator using If-Else | Loops, Conditional Statements, Arithmetic Operators |
+| 04 | Calculator using Switch | Switch-Case, Loops, Arithmetic Operators |
+| 05 | Marks Grade Calculator | If-Else Ladder, Logical Operators |
+| 06 | Star Pattern Generator | Nested Loops, Pattern Printing |
+| 07 | Armstrong Number Checker | While Loop, Digit Extraction, Arithmetic Operations |
+| 08 | Palindrome Checker | Loops, Digit Extraction, Number Reversal, Digit Counting, Sum of Digits |
 
-## Repo Structure
-```text
-c-programming-projects/
-├── even_odd_checker.c
-├── voting_age_verifier.c
-├── calculator_ifelse.c
-├── calculator_switch.c
-├── grade_calculator.c
-├── star_patterns.c
-├── armstrong_number.c
-└── README.md
-```
+## Technologies & Tools
 
-## How to Run Any Project
+- **Language:** C
+- **Compiler:** GCC
+- **Editor:** Visual Studio Code
+- **Environment:** Windows / Linux
 
-```bash
-gcc filename.c -o output
+## Compilation and Execution
 
-# Linux / macOS
-./output
+Ensure GCC is installed and configured on your system.
 
-# Windows (MSYS2)
-./output.exe
-```
+1. Clone the repository:
 
-## Goals
+   ```bash
+   git clone https://github.com/V31LCRYP7/C-programming-projects.git
+   ```
 
-- Build a strong foundation in C (pointers, arrays, strings, file handling)
-- Add a new project regularly
-- Eventually move toward systems and security-focused programs
+2. Navigate to the repository:
+
+   ```bash
+   cd C-programming-projects
+   ```
+
+3. Compile a program:
+
+   ```bash
+   gcc palindrome.c -o palindrome
+   ```
+
+4. Execute the program:
+
+   **Linux:**
+   ```bash
+   ./palindrome
+   ```
+
+   **Windows:**
+   ```bash
+   palindrome.exe
+   ```
+
+Replace `palindrome.c` with the filename of the program you want to execute.
+
+## Learning Objectives
+
+- Develop a strong foundation in C programming.
+- Understand programming logic and problem-solving techniques.
+- Gain practical experience with loops, arrays, pointers, and functions.
+- Improve code readability and programming practices.
+- Progress towards developing more complex systems-level projects.
+
+## Repository Status
+
+This repository is actively maintained and updated as I continue learning C programming and implementing new concepts.
 
 ## Author
 
-Mayur: learning C step by step and building in public. Feedback is welcome! 🙌
+**Mayur**
+
+GitHub: [@V31LCRYP7](https://github.com/V31LCRYP7)
+
+---
+
+*Learning by building. Improving through practice.*
